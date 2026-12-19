@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(VirusTotalDesktop LANGUAGES CXX)
+add_executable(VirusTotalDesktop WIN32 main.cpp)
+target_compile_features(VirusTotalDesktop PRIVATE cxx_std_17)
+target_link_libraries(VirusTotalDesktop PRIVATE winhttp bcrypt comdlg32)
